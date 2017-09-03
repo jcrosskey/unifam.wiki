@@ -4,7 +4,7 @@ This page describes the steps to construct UniFam HMM database, the annotation f
 Download all the protein sequences from UniProt, and their annotation files in flat format. Click [here](http://www.uniprot.org/downloads) for link to the download page.
 
 ### Step2 ###
-Sort all protein sequences by their sequence lengths in decreasing order, and cluster them with the following criteria: pairwise identity \(\ge\) **80%**, and shorter protein is at least **80%** as long as the longer protein.
+Sort all protein sequences by their sequence lengths in decreasing order, and cluster them with the following criteria: pairwise identity >= **80%**, and shorter protein is at least **80%** as long as the longer protein.
 
 We set the minimum sequence length to 30, which means proteins shorter than **30** amino acids won't be considered or clustered. We also filter out sequences longer than **5000** so that HMMER commands do not use too much memory (roughly within 1G). The clustering is done with *usearch* and the result is saved in the UC (USEARCH cluster) format. The description of the file can be found here:  [http://www.drive5.com/usearch/manual/opt_uc.html](http://www.drive5.com/usearch/manual/opt_uc.html)
 
